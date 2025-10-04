@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+
+<html class="light" lang="it">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Contatti - A Cor Non Si Comanda</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&amp;display=swap"
+        rel="stylesheet" />
+    <script>tailwind.config = { darkMode: "class", theme: { extend: { colors: { primary: "#a8008e", "background-light": "#f8f5f8", "background-dark": "#230f20", terracotta: "#E2725B", olive: "#556B2F", turquoise: "#40E0D0", "text-light": "#1b130d", "text-dark": "#f3ece7" }, fontFamily: { display: "Newsreader", sans: ["'Noto Sans'", "sans-serif"] }, borderRadius: { DEFAULT: "0.25rem", lg: "0.5rem", xl: "0.75rem", full: "9999px" } } } };</script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings:
+                'FILL' 0,
+                'wght' 400,
+                'GRAD' 0,
+                'opsz' 24
+        }
+    </style>
+    <style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+    <style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark font-sans">
+    <div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+        <div class="flex items-center bg-background-light dark:bg-background-dark p-4 pb-2 justify-between">
+            <div class="text-text-light dark:text-text-dark flex size-12 shrink-0 items-center">
+                <span class="material-symbols-outlined text-2xl">arrow_back</span>
+            </div>
+            <h1
+                class="text-text-light dark:text-text-dark text-xl font-display font-bold leading-tight tracking-[-0.015em] flex-1 text-center">
+                Contatti</h1>
+            <div class="flex w-12 items-center justify-end">
+            </div>
+        </div>
+        <div class="flex-grow px-4 pb-24">
+            <p class="text-text-light dark:text-text-dark text-base font-normal leading-relaxed pb-3 pt-1">
+                Siamo sempre aperti a nuove collaborazioni e idee. Contattaci per informazioni sugli eventi, proposte di
+                collaborazione o per qualsiasi altra richiesta.
+            </p>
+            <div class="space-y-3 pt-1">
+                <div
+                    class="flex items-center gap-4 bg-background-light dark:bg-background-dark px-4 py-3 min-h-14 justify-between rounded-lg border border-gray-200 dark:border-gray-700">
+                    <div class="flex items-center gap-4">
+                        <div
+                            class="text-text-light dark:text-text-dark flex items-center justify-center rounded-lg bg-primary/20 shrink-0 size-10">
+                            <span class="material-symbols-outlined">mail</span>
+                        </div>
+                        <p
+                            class="text-text-light dark:text-text-dark text-base font-normal leading-normal flex-1 truncate">
+                            info@acornonsicomanda.it</p>
+                    </div>
+                    <div class="shrink-0">
+                        <div class="text-text-light dark:text-text-dark flex size-7 items-center justify-center">
+                            <span class="material-symbols-outlined">content_copy</span>
+                        </div>
+                    </div>
+                </div>
+                <div
+                    class="flex items-center gap-4 bg-background-light dark:bg-background-dark px-4 py-3 min-h-14 justify-between rounded-lg border border-gray-200 dark:border-gray-700">
+                    <div class="flex items-center gap-4">
+                        <div
+                            class="text-text-light dark:text-text-dark flex items-center justify-center rounded-lg bg-primary/20 shrink-0 size-10">
+                            <span class="material-symbols-outlined">call</span>
+                        </div>
+                        <p
+                            class="text-text-light dark:text-text-dark text-base font-normal leading-normal flex-1 truncate">
+                            +39 123 456 7890</p>
+                    </div>
+                    <div class="shrink-0">
+                        <div class="text-text-light dark:text-text-dark flex size-7 items-center justify-center">
+                            <span class="material-symbols-outlined">content_copy</span>
+                        </div>
+                    </div>
+                </div>
+                <div
+                    class="flex items-center gap-4 bg-background-light dark:bg-background-dark px-4 py-3 min-h-14 justify-between rounded-lg border border-gray-200 dark:border-gray-700">
+                    <div class="flex items-center gap-4">
+                        <div
+                            class="text-text-light dark:text-text-dark flex items-center justify-center rounded-lg bg-primary/20 shrink-0 size-10">
+                            <span class="material-symbols-outlined">location_on</span>
+                        </div>
+                        <p
+                            class="text-text-light dark:text-text-dark text-base font-normal leading-normal flex-1 truncate">
+                            Via Vecchia, Corigliano d'Otranto, LE, Italia</p>
+                    </div>
+                    <div class="shrink-0">
+                        <div class="text-text-light dark:text-text-dark flex size-7 items-center justify-center">
+                            <span class="material-symbols-outlined">content_copy</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="pt-6">
+                <form class="space-y-4">
+                    <div>
+                        <label class="block text-sm font-medium text-text-light dark:text-text-dark font-display"
+                            for="name">Nome</label>
+                        <input
+                            class="mt-1 block w-full rounded-md bg-white dark:bg-gray-800 border-gray-300 dark:border-gray-600 shadow-sm focus:border-primary focus:ring focus:ring-primary focus:ring-opacity-50 text-text-light dark:text-text-dark"
+                            id="name" name="name" type="text" />
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-text-light dark:text-text-dark font-display"
+                            for="email">Email</label>
+                        <input
+                            class="mt-1 block w-full rounded-md bg-white dark:bg-gray-800 border-gray-300 dark:border-gray-600 shadow-sm focus:border-primary focus:ring focus:ring-primary focus:ring-opacity-50 text-text-light dark:text-text-dark"
+                            id="email" name="email" type="email" />
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-text-light dark:text-text-dark font-display"
+                            for="subject">Oggetto</label>
+                        <input
+                            class="mt-1 block w-full rounded-md bg-white dark:bg-gray-800 border-gray-300 dark:border-gray-600 shadow-sm focus:border-primary focus:ring focus:ring-primary focus:ring-opacity-50 text-text-light dark:text-text-dark"
+                            id="subject" name="subject" type="text" />
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-text-light dark:text-text-dark font-display"
+                            for="message">Messaggio</label>
+                        <textarea
+                            class="mt-1 block w-full rounded-md bg-white dark:bg-gray-800 border-gray-300 dark:border-gray-600 shadow-sm focus:border-primary focus:ring focus:ring-primary focus:ring-opacity-50 text-text-light dark:text-text-dark"
+                            id="message" name="message" rows="4"></textarea>
+                    </div>
+                    <div>
+                        <button
+                            class="w-full bg-primary text-white py-3 px-4 rounded-lg font-bold text-lg hover:bg-opacity-90 transition-colors"
+                            type="submit">Invia Messaggio</button>
+                    </div>
+                </form>
+            </div>
+            <div class="pt-8 text-center">
+                <h3 class="text-lg font-display font-semibold text-text-light dark:text-text-dark">Seguici sui Social
+                </h3>
+                <div class="flex justify-center space-x-6 py-4">
+                    <a class="text-text-light dark:text-text-dark hover:text-primary transition-colors" href="#">
+                        <svg aria-hidden="true" class="w-8 h-8" fill="currentColor" viewbox="0 0 24 24">
+                            <path clip-rule="evenodd"
+                                d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"
+                                fill-rule="evenodd"></path>
+                        </svg>
+                    </a>
+                    <a class="text-text-light dark:text-text-dark hover:text-primary transition-colors" href="#">
+                        <svg aria-hidden="true" class="w-8 h-8" fill="currentColor" viewbox="0 0 24 24">
+                            <path clip-rule="evenodd"
+                                d="M12.315 2c-4.02.05-5.454.21-6.43.58a5.16 5.16 0 00-1.8 1.05c-.6.6-.92 1.2-1.05 1.8-.37.976-.53 2.41-.58 6.43s.21 5.454.58 6.43c.13.6.45 1.2 1.05 1.8.6.6 1.2.92 1.8 1.05.976.37 2.41.53 6.43.58s5.454-.21 6.43-.58c.6-.13 1.2-.45 1.8-1.05.6-.6.92-1.2 1.05-1.8.37-.976.53-2.41.58-6.43s-.21-5.454-.58-6.43a5.16 5.16 0 00-1.05-1.8c-.6-.6-1.2-.92-1.8-1.05C17.769 2.21 16.335 2.05 12.315 2zM12 7.15c2.67 0 4.85 2.18 4.85 4.85S14.67 16.85 12 16.85 7.15 14.67 7.15 12 9.33 7.15 12 7.15zm5.17-1.8c-.65 0-1.18.53-1.18 1.18s.53 1.18 1.18 1.18 1.18-.53 1.18-1.18-.53-1.18-1.18-1.18zM12 9a3 3 0 100 6 3 3 0 000-6z"
+                                fill-rule="evenodd"></path>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+            <div class="pt-8 pb-12">
+                <h3 class="text-lg font-display font-semibold text-center text-text-light dark:text-text-dark mb-4">Dove
+                    Siamo</h3>
+                <div class="aspect-w-16 aspect-h-9 rounded-xl overflow-hidden">
+                    <img alt="A map showing the location of the association in Corigliano d'Otranto"
+                        class="w-full h-full object-cover" data-location="Corigliano d'Otranto"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuCMGfAj5wK3g-asqIpsj3K-n0vJTiKY3jZugJNcMJLSHQjSQWO5zJym_pEQDIThjJMFeh4XCDqHVw-tZzjki5gCdu5hU1wfbw_-CTlEsC7A_fDLiORCxAkZ-lV6PXMcLl-zKDe5SdCmqtikB86JbXDPJC20h-FXcym-pPOJPFna86PHvUzeHoyO6NA0nbs9CLHVyzB9yUBZia1IXMS9vBa4VUyi7318KFYwLdfgQly-tfeyCVbzbw5kx7Ht155ul_UI2ppATkRPv0PC" />
+                </div>
+            </div>
+        </div>
+        <nav
+            class="fixed bottom-0 left-0 right-0 bg-background-light dark:bg-background-dark border-t border-gray-200 dark:border-gray-700 flex justify-around py-2">
+            <a class="flex flex-col items-center justify-center text-text-light dark:text-text-dark w-1/5" href="#">
+                <span class="material-symbols-outlined">home</span>
+                <span class="text-xs">Home</span>
+            </a>
+            <a class="flex flex-col items-center justify-center text-text-light dark:text-text-dark w-1/5" href="#">
+                <span class="material-symbols-outlined">group</span>
+                <span class="text-xs">Chi siamo</span>
+            </a>
+            <a class="flex flex-col items-center justify-center text-text-light dark:text-text-dark w-1/5" href="#">
+                <span class="material-symbols-outlined">event</span>
+                <span class="text-xs">Eventi</span>
+            </a>
+            <a class="flex flex-col items-center justify-center text-text-light dark:text-text-dark w-1/5" href="#">
+                <span class="material-symbols-outlined">photo_camera</span>
+                <span class="text-xs">Galleria</span>
+            </a>
+            <a class="flex flex-col items-center justify-center text-primary dark:text-primary w-1/5" href="#">
+                <span class="material-symbols-outlined">mail</span>
+                <span class="text-xs font-bold">Contatti</span>
+            </a>
+        </nav>
+    </div>
+</body>
+
+</html>

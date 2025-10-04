@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Gallery - A Cor Non Si Comanda</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&amp;family=Newsreader:wght@400;500;700&amp;display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+    <script>tailwind.config = { darkMode: "class", theme: { extend: { colors: { primary: "#a8008e", "background-light": "#f8f5f8", "background-dark": "#230f20" }, fontFamily: { display: "Newsreader", sans: ["Noto Sans", "sans-serif"] }, borderRadius: { DEFAULT: "0.25rem", lg: "0.5rem", xl: "0.75rem", full: "9999px" } } } };</script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings:
+                'FILL' 0,
+                'wght' 400,
+                'GRAD' 0,
+                'opsz' 24
+        }
+    </style>
+    <style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+    <style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark font-sans text-stone-900 dark:text-stone-100">
+    <div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+        <div
+            class="flex items-center bg-background-light dark:bg-background-dark p-4 pb-2 justify-between sticky top-0 z-10 border-b border-stone-200 dark:border-stone-800">
+            <a class="flex items-center justify-center rounded-lg h-12 w-12 bg-transparent text-stone-900 dark:text-stone-100 text-base font-bold leading-normal tracking-[0.015em] min-w-0 p-0"
+                href="#">
+                <span class="material-symbols-outlined text-2xl">arrow_back</span>
+            </a>
+            <h2
+                class="text-stone-900 dark:text-stone-100 text-lg font-display font-bold leading-tight tracking-[-0.015em] flex-1 text-center">
+                Gallery</h2>
+            <button
+                class="flex items-center justify-center rounded-lg h-12 w-12 bg-transparent text-stone-900 dark:text-stone-100 text-base font-bold leading-normal tracking-[0.015em] min-w-0 p-0">
+                <span class="material-symbols-outlined text-2xl">cerca</span>
+            </button>
+        </div>
+        <div class="flex gap-3 p-4 overflow-x-auto whitespace-nowrap">
+            <button
+                class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-primary/20 dark:bg-primary/30 pl-4 pr-2">
+                <p class="text-stone-900 dark:text-stone-100 text-sm font-medium leading-normal">All</p>
+                <span
+                    class="material-symbols-outlined text-stone-900 dark:text-stone-100 text-xl">arrow_drop_down</span>
+            </button>
+            <button
+                class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-stone-200 dark:bg-stone-800 pl-4 pr-2">
+                <p class="text-stone-900 dark:text-stone-100 text-sm font-medium leading-normal">Events</p>
+                <span
+                    class="material-symbols-outlined text-stone-900 dark:text-stone-100 text-xl">arrow_drop_down</span>
+            </button>
+            <button
+                class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-stone-200 dark:bg-stone-800 pl-4 pr-2">
+                <p class="text-stone-900 dark:text-stone-100 text-sm font-medium leading-normal">Music</p>
+                <span
+                    class="material-symbols-outlined text-stone-900 dark:text-stone-100 text-xl">arrow_drop_down</span>
+            </button>
+            <button
+                class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-stone-200 dark:bg-stone-800 pl-4 pr-2">
+                <p class="text-stone-900 dark:text-stone-100 text-sm font-medium leading-normal">Dance</p>
+                <span
+                    class="material-symbols-outlined text-stone-900 dark:text-stone-100 text-xl">arrow_drop_down</span>
+            </button>
+        </div>
+        <div class="grid grid-cols-[repeat(auto-fit,minmax(158px,1fr))] gap-3 p-4">
+            <div class="relative bg-cover bg-center flex flex-col gap-3 rounded-lg justify-end p-4 aspect-[3/4]"
+                data-alt="A group of people dancing a traditional Salento dance at sunset."
+                style='background-image: linear-gradient(0deg, rgba(0, 0, 0, 0.6) 0%, rgba(0, 0, 0, 0) 100%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuAJXlqxdl-R4e5do-GPjx-us7CoymeM9ZJT9iexWS2W1YemEM7klFr9xJqV2LqxwzNGRk7a7tIaJSZaZcfYxv_d3aIVFU1cMNGhKZsN3x7fHW9GlzM6ODxVIaRa4LXcf_DooI4tvM5fw-iqZiaVOD4fs4SKCw3YimPOiZZJ4sVUEMtcxB01Tqlm1JfuMYPzLR52RLMRHZDTWNDbLnP_9EEiMnR8IXMdhhGBT81PrbMKJSM03_lfZKGsAaTymiKeoS8jmAlpjHxsbFuA");'>
+                <p class="text-white text-base font-display font-bold leading-tight w-full line-clamp-2">Pizzica Night
+                </p>
+                <p class="text-white/80 text-xs font-sans">Aug 2023</p>
+            </div>
+            <div class="relative bg-cover bg-center flex flex-col gap-3 rounded-lg justify-end p-4 aspect-[3/4]"
+                data-alt="A close-up of a musician playing a tambourine with passion."
+                style='background-image: linear-gradient(0deg, rgba(0, 0, 0, 0.6) 0%, rgba(0, 0, 0, 0) 100%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuDCSjzGvrQZyxT5-J_LX5LfQoi0ap6qFNFPqBwh2okP94uWMK7drM8N6zuy3Sgpe26mwTOwduAbODZbl4e-5gxgp5gR7iFkazCqlsf62dsbNo2MAGFBGzD398j1H-GFlNBRF2JyV9UbvOHD8C4ogNHXT-TLW9BR2QMEZA40Bk6YqnVqrnSlgwkIl-S25kV9-87tlRueLWIUEJTd1jxN3RQrZlco1nWzVxQ2-vxXx2ZE4Ixaa5uPYLAwpUd_ApJVy9qmx19Y5BOdKjF-");'>
+                <span
+                    class="material-symbols-outlined absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 text-white/80 text-5xl bg-black/30 rounded-full p-2">play_circle</span>
+                <p class="text-white text-base font-display font-bold leading-tight w-full line-clamp-2">Taranta Rhythms
+                </p>
+                <p class="text-white/80 text-xs font-sans">Jul 2023</p>
+            </div>
+            <div class="relative bg-cover bg-center flex flex-col gap-3 rounded-lg justify-end p-4 aspect-[3/4]"
+                data-alt="A colorful procession through a narrow street in a Salento town."
+                style='background-image: linear-gradient(0deg, rgba(0, 0, 0, 0.6) 0%, rgba(0, 0, 0, 0) 100%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuB-NLCZ2E5rIX11E0Jvqrn_IenGOHjDznNM2nw3i8L2JH62ozll_RYHK5Fb4a0I8L_h5UYTC-fy1Df-UUpxirYc8cHceUM79A6_OGtkWVj8HU8sq0JAvhn4IEV0U5c-gMG_QM00DPGRnzVp6rezTaNmxj4whkT3bFNVFKXpw56qwbTPjZ8jcAAaP2PyVYWLXpu-w90tOH-XsudshOPTp2-S9vDGpRiSqMiQVp3h0rMtPmMZPbKO1mr7alYAmHN3FYxThxTJr1Fusr3X");'>
+                <p class="text-white text-base font-display font-bold leading-tight w-full line-clamp-2">Festa Patronale
+                </p>
+                <p class="text-white/80 text-xs font-sans">Sep 2023</p>
+            </div>
+            <div class="relative bg-cover bg-center flex flex-col gap-3 rounded-lg justify-end p-4 aspect-[3/4]"
+                data-alt="A chef preparing traditional Salento pasta."
+                style='background-image: linear-gradient(0deg, rgba(0, 0, 0, 0.6) 0%, rgba(0, 0, 0, 0) 100%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuBcnisLE9zk__lg6_YDISamIl0aUNiiHdd4ZSzuAx6FGSoHEYz27t3g0FwvgbALHv-8YpbGVZyD6FMgiinpznHUH5v7cMyPrp98W9lJxfFFPqmY0kMzYZlR_bbZwHRugU3MsiQhK36uswYhcXWtzW2xja_LDu8RjWwMwRX7q_Wc9NELp464zJk-rHYBeyhKnz0qc37HSiTYDpXHLeAfhqfp6XzqPJ6iNFWkDHsLaJQb_7oZEfYkWvDWbiDg9MYvRZEDtSLPuYBKvI81");'>
+                <p class="text-white text-base font-display font-bold leading-tight w-full line-clamp-2">Cucina
+                    Salentina</p>
+                <p class="text-white/80 text-xs font-sans">Jun 2023</p>
+            </div>
+            <div class="relative bg-cover bg-center flex flex-col gap-3 rounded-lg justify-end p-4 aspect-[3/4]"
+                data-alt="A band playing traditional music on a stage lit by warm lights."
+                style='background-image: linear-gradient(0deg, rgba(0, 0, 0, 0.6) 0%, rgba(0, 0, 0, 0) 100%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuDGsMMrLL8a99G2tIPrlYInyB3_CQUScYo34cwKJ4OLzQ95eujzZOxnY-9hagHZbspElZnJ81OBc7BZL33aeVgRqjTPEnnZnxWOb7FRPwKnjeStWkCXSC4OlZHAM6Istg2Uanq3Ci9y1TTr8kcXTX9CRmjrv5i-bLuwTwstOj7U91nv0Zl6Htbbwl9NbosR83Nir00nmmFIogb_TSz8xNJHkSrwupKxKi45JfPGWRJoimNLFCJIl3wxHq2RnFQ6UwEorxmAGybNrdNS");'>
+                <span
+                    class="material-symbols-outlined absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 text-white/80 text-5xl bg-black/30 rounded-full p-2">play_circle</span>
+                <p class="text-white text-base font-display font-bold leading-tight w-full line-clamp-2">Live Concert
+                </p>
+                <p class="text-white/80 text-xs font-sans">Oct 2023</p>
+            </div>
+            <div class="relative bg-cover bg-center flex flex-col gap-3 rounded-lg justify-end p-4 aspect-[3/4]"
+                data-alt="An aerial view of the Salento coast with turquoise water."
+                style='background-image: linear-gradient(0deg, rgba(0, 0, 0, 0.6) 0%, rgba(0, 0, 0, 0) 100%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuBMgDoSPBlhnmoE5dsuGpER2_JkMYM-n-UUt8jbMeVWMWXx_PVOv6KF6irQxOeUJ_6wmCZ3yPDajehfEHnIOZ4AbDzRSNPge8oLmvjJArzUFlss0-Y1CL3AX_AIPTTQo-YAc_FUq-ynOaCl_Xz4GuWUPYb2FkM_ujca12VY3plw9SHw8Xg8C_BuViB3W46te66cqLG5IlaDw9pNNh-izcj2dP7vnYrPTelxbjL577oLRO2MJGhS_R5fHD1UdOAhTQU9AdsFF2_kzDpi");'>
+                <p class="text-white text-base font-display font-bold leading-tight w-full line-clamp-2">Salento
+                    Landscapes</p>
+                <p class="text-white/80 text-xs font-sans">May 2023</p>
+            </div>
+        </div>
+        <div class="flex px-4 py-3">
+            <button
+                class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-5 flex-1 bg-primary text-white text-base font-bold leading-normal tracking-[0.015em]">
+                <span class="truncate">Load More</span>
+            </button>
+        </div>
+        <div
+            class="flex gap-2 border-t border-stone-200 dark:border-stone-800 bg-background-light dark:bg-background-dark px-4 pb-3 pt-2 sticky bottom-0 z-10">
+            <a class="flex flex-1 flex-col items-center justify-end gap-1 text-stone-500 dark:text-stone-400" href="#">
+                <span class="material-symbols-outlined text-2xl">home</span>
+                <p class="text-xs font-medium leading-normal tracking-[0.015em]">Home</p>
+            </a>
+            <a class="flex flex-1 flex-col items-center justify-end gap-1 text-stone-500 dark:text-stone-400" href="#">
+                <span class="material-symbols-outlined text-2xl">calendar_month</span>
+                <p class="text-xs font-medium leading-normal tracking-[0.015em]">Events</p>
+            </a>
+            <a class="flex flex-1 flex-col items-center justify-end gap-1 text-primary" href="#">
+                <span class="material-symbols-outlined text-2xl"
+                    style="font-variation-settings: 'FILL' 1;">photo_library</span>
+                <p class="text-xs font-medium leading-normal tracking-[0.015em]">Gallery</p>
+            </a>
+            <a class="flex flex-1 flex-col items-center justify-end gap-1 text-stone-500 dark:text-stone-400" href="#">
+                <span class="material-symbols-outlined text-2xl">info</span>
+                <p class="text-xs font-medium leading-normal tracking-[0.015em]">Su di noi</p>
+            </a>
+        </div>
+    </div>
+</body>
+
+</html>

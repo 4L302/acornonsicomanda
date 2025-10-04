@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Add/Edit Gallery Item</title>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&amp;display=swap"
+        rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script
+        id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { primary: "#a8008e", "background-light": "#f8f5f8", "background-dark": "#230f20" }, fontFamily: { display: "Newsreader" }, borderRadius: { DEFAULT: "0.25rem", lg: "0.5rem", xl: "0.75rem", full: "9999px" } } } };</script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings:
+                'FILL' 0,
+                'wght' 400,
+                'GRAD' 0,
+                'opsz' 24
+        }
+    </style>
+    <style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark font-display">
+    <div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+        <div class="flex items-center bg-background-light dark:bg-background-dark p-4 pb-2 justify-between">
+            <div class="text-[#1b130d] dark:text-white flex size-12 shrink-0 items-center">
+                <span class="material-symbols-outlined">arrow_back</span>
+            </div>
+            <h2
+                class="text-[#1b130d] dark:text-white text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center">
+                Add New Item</h2>
+            <div class="flex w-12 items-center justify-end">
+                <p class="text-primary text-base font-bold leading-normal tracking-[0.015em] shrink-0">Save</p>
+            </div>
+        </div>
+        <div class="flex-grow p-4 space-y-6">
+            <div class="flex w-full grow bg-background-light dark:bg-background-dark @container py-3">
+                <div
+                    class="w-full gap-1 overflow-hidden bg-background-light dark:bg-background-dark @[480px]:gap-2 aspect-[3/2] flex flex-col items-center justify-center border-2 border-dashed border-[#e7d9cf] dark:border-primary/30 rounded-lg">
+                    <div class="text-[#9a6c4c] dark:text-primary/70 flex flex-col items-center justify-center">
+                        <span class="material-symbols-outlined text-5xl">cloud_upload</span>
+                        <p class="text-base font-medium">Tap to select media</p>
+                    </div>
+                </div>
+            </div>
+            <div class="flex flex-col gap-3">
+                <div class="flex gap-6 justify-between">
+                    <p class="text-[#1b130d] dark:text-white text-base font-medium leading-normal">Uploading...</p>
+                </div>
+                <div class="rounded-lg bg-[#e7d9cf] dark:bg-primary/30">
+                    <div class="h-2 rounded-lg bg-primary" style="width: 60%;"></div>
+                </div>
+            </div>
+            <div class="flex max-w-[480px] flex-wrap items-end gap-4">
+                <label class="flex flex-col min-w-40 flex-1">
+                    <p class="text-[#1b130d] dark:text-white text-base font-medium leading-normal pb-2">Caption</p>
+                    <textarea
+                        class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-[#1b130d] dark:text-white focus:outline-0 focus:ring-0 border-none bg-[#f3ece7] dark:bg-[#3a2d21] focus:border-none min-h-36 placeholder:text-[#9a6c4c] dark:placeholder:text-primary/70 p-4 text-base font-normal leading-normal"
+                        placeholder="Add a description to your media..."></textarea>
+                </label>
+            </div>
+            <div class="flex max-w-[480px] flex-wrap items-end gap-4">
+                <label class="flex flex-col min-w-40 flex-1">
+                    <p class="text-[#1b130d] dark:text-white text-base font-medium leading-normal pb-2">Category</p>
+                    <select
+                        class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-[#1b130d] dark:text-white focus:outline-0 focus:ring-0 border-none bg-[#f3ece7] dark:bg-[#3a2d21] focus:border-none h-14 bg-no-repeat bg-right-4 bg-[length:24px_24px] placeholder:text-[#9a6c4c] dark:placeholder:text-primary/70 p-4 text-base font-normal leading-normal appearance-none"
+                        style="background-image: url('data:image/svg+xml,%3csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%2724px%27 height=%2724px%27 fill=%27rgb(154,108,76)%27 viewBox=%270 0 256 256%27%3e%3cpath d=%27M181.66,170.34a8,8,0,0,1,0,11.32l-48,48a8,8,0,0,1-11.32,0l-48-48a8,8,0,0,1,11.32-11.32L128,212.69l42.34-42.35A8,8,0,0,1,181.66,170.34Zm-96-84.68L128,43.31l42.34,42.35a8,8,0,0,0,11.32-11.32l-48-48a8,8,0,0,0-11.32,0l-48,48A8,8,0,0,0,85.66,85.66Z%27%3e%3c/path%3e%3c/svg%3e');">
+                        <option value="one">Select a category</option>
+                        <option value="two">Festivals</option>
+                        <option value="three">Landscapes</option>
+                        <option value="four">Cuisine</option>
+                    </select>
+                </label>
+            </div>
+            <div class="flex items-center justify-between p-4 bg-[#f3ece7] dark:bg-[#3a2d21] rounded-lg">
+                <p class="text-[#1b130d] dark:text-white text-base font-medium">Publicly Visible</p>
+                <div class="relative inline-block w-10 mr-2 align-middle select-none">
+                    <input
+                        class="toggle-checkbox absolute block w-6 h-6 rounded-full bg-white dark:bg-background-dark border-4 appearance-none cursor-pointer"
+                        id="toggle" name="toggle" type="checkbox" />
+                    <label
+                        class="toggle-label block overflow-hidden h-6 rounded-full bg-[#e7d9cf] dark:bg-primary/30 cursor-pointer"
+                        for="toggle"></label>
+                </div>
+            </div>
+            <div class="flex items-center justify-center p-4">
+                <button class="flex items-center gap-2 text-red-500 text-base font-bold">
+                    <span class="material-symbols-outlined">delete</span>
+                    Delete Item
+                </button>
+            </div>
+        </div>
+    </div>
+    <style>
+        .toggle-checkbox:checked {
+            right: 0;
+            border-color: #ec6d13;
+        }
+
+        .toggle-checkbox:checked+.toggle-label {
+            background-color: #ec6d13;
+        }
+
+        .dark .toggle-checkbox:checked {
+            border-color: #f8f7f6;
+        }
+
+        .dark .toggle-checkbox:checked+.toggle-label {
+            background-color: #ec6d13;
+        }
+    </style>
+</body>
+
+</html>

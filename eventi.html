@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Events - A Cor Non Si Comanda</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&amp;display=swap"
+        rel="stylesheet" />
+    <script>tailwind.config = { darkMode: "class", theme: { extend: { colors: { primary: "#a8008e", secondary: "#556B2F", accent: "#FFD700", "background-light": "#f8f5f8", "background-dark": "#230f20", "text-light": "#36454F", "text-dark": "#f8f7f6" }, fontFamily: { display: "Newsreader" }, borderRadius: { DEFAULT: "0.25rem", lg: "0.5rem", xl: "0.75rem", full: "9999px" } } } };</script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+    <style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+    <style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark font-display text-text-light dark:text-text-dark">
+    <div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+        <div class="flex items-center bg-background-light dark:bg-background-dark p-4 pb-2 justify-between">
+            <a class="flex size-12 shrink-0 items-center justify-start" href="#">
+                <span class="material-symbols-outlined text-text-light dark:text-text-dark text-2xl">
+                    arrow_back_ios
+                </span>
+            </a>
+            <h2
+                class="text-text-light dark:text-text-dark text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center">
+                Events</h2>
+            <div class="flex w-12 items-center justify-end">
+                <button
+                    class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 bg-transparent text-text-light dark:text-text-dark gap-2 text-base font-bold leading-normal tracking-[0.015em] min-w-0 p-0">
+                    <span class="material-symbols-outlined text-2xl">
+                        search
+                    </span>
+                </button>
+            </div>
+        </div>
+        <div class="flex flex-wrap items-center justify-center gap-6 p-4">
+            <div class="flex min-w-72 max-w-[336px] flex-1 flex-col gap-0.5">
+                <div class="flex items-center p-1 justify-between">
+                    <button>
+                        <span
+                            class="material-symbols-outlined text-text-light dark:text-text-dark flex size-10 items-center justify-center text-lg">
+                            chevron_left
+                        </span>
+                    </button>
+                    <p class="text-text-light dark:text-text-dark text-base font-bold leading-tight flex-1 text-center">
+                        August 2024</p>
+                    <button>
+                        <span
+                            class="material-symbols-outlined text-text-light dark:text-text-dark flex size-10 items-center justify-center text-lg">
+                            chevron_right
+                        </span>
+                    </button>
+                </div>
+                <div class="grid grid-cols-7">
+                    <p
+                        class="text-text-light/70 dark:text-text-dark/70 text-[13px] font-bold leading-normal tracking-[0.015em] flex h-12 w-full items-center justify-center pb-0.5">
+                        S</p>
+                    <p
+                        class="text-text-light/70 dark:text-text-dark/70 text-[13px] font-bold leading-normal tracking-[0.015em] flex h-12 w-full items-center justify-center pb-0.5">
+                        M</p>
+                    <p
+                        class="text-text-light/70 dark:text-text-dark/70 text-[13px] font-bold leading-normal tracking-[0.015em] flex h-12 w-full items-center justify-center pb-0.5">
+                        T</p>
+                    <p
+                        class="text-text-light/70 dark:text-text-dark/70 text-[13px] font-bold leading-normal tracking-[0.015em] flex h-12 w-full items-center justify-center pb-0.5">
+                        W</p>
+                    <p
+                        class="text-text-light/70 dark:text-text-dark/70 text-[13px] font-bold leading-normal tracking-[0.015em] flex h-12 w-full items-center justify-center pb-0.5">
+                        T</p>
+                    <p
+                        class="text-text-light/70 dark:text-text-dark/70 text-[13px] font-bold leading-normal tracking-[0.015em] flex h-12 w-full items-center justify-center pb-0.5">
+                        F</p>
+                    <p
+                        class="text-text-light/70 dark:text-text-dark/70 text-[13px] font-bold leading-normal tracking-[0.015em] flex h-12 w-full items-center justify-center pb-0.5">
+                        S</p>
+                    <button
+                        class="h-12 w-full text-text-light dark:text-text-dark col-start-5 text-sm font-medium leading-normal">
+                        <div class="flex size-full items-center justify-center rounded-full">1</div>
+                    </button>
+                    <button class="h-12 w-full text-text-light dark:text-text-dark text-sm font-medium leading-normal">
+                        <div class="flex size-full items-center justify-center rounded-full">2</div>
+                    </button>
+                    <button class="h-12 w-full text-text-light dark:text-text-dark text-sm font-medium leading-normal">
+                        <div class="flex size-full items-center justify-center rounded-full">3</div>
+                    </button>
+                    <button class="h-12 w-full text-text-light dark:text-text-dark text-sm font-medium leading-normal">
+                        <div class="flex size-full items-center justify-center rounded-full">4</div>
+                    </button>
+                    <button class="h-12 w-full text-text-light dark:text-text-dark text-sm font-medium leading-normal">
+                        <div class="flex size-full items-center justify-center rounded-full">5</div>
+                    </button>
+                    <button class="h-12 w-full text-text-light dark:text-text-dark text-sm font-medium leading-normal">
+                        <div class="flex size-full items-center justify-center rounded-full">6</div>
+                    </button>
+                    <button class="h-12 w-full text-text-light dark:text-text-dark text-sm font-medium leading-normal">
+                        <div class="flex size-full items-center justify-center rounded-full">7</div>
+                    </button>
+                    <button class="h-12 w-full text-text-light dark:text-text-dark text-sm font-medium leading-normal">
+                        <div class="flex size-full items-center justify-center rounded-full">8</div>
+                    </button>
+                    <button class="h-12 w-full text-text-light dark:text-text-dark text-sm font-medium leading-normal">
+                        <div class="flex size-full items-center justify-center rounded-full">9</div>
+                    </button>
+                    <button class="h-12 w-full text-text-light dark:text-text-dark text-sm font-medium leading-normal">
+                        <div class="flex size-full items-center justify-center rounded-full">10</div>
+                    </button>
+                    <button class="h-12 w-full text-text-light dark:text-text-dark text-sm font-medium leading-normal">
+                        <div class="flex size-full items-center justify-center rounded-full">11</div>
+                    </button>
+                    <button class="h-12 w-full text-text-light dark:text-text-dark text-sm font-medium leading-normal">
+                        <div class="flex size-full items-center justify-center rounded-full">12</div>
+                    </button>
+                    <button class="h-12 w-full text-text-light dark:text-text-dark text-sm font-medium leading-normal">
+                        <div class="flex size-full items-center justify-center rounded-full">13</div>
+                    </button>
+                    <button class="h-12 w-full text-text-light dark:text-text-dark text-sm font-medium leading-normal">
+                        <div class="flex size-full items-center justify-center rounded-full">14</div>
+                    </button>
+                    <button class="h-12 w-full text-white text-sm font-medium leading-normal">
+                        <div class="flex size-full items-center justify-center rounded-full bg-primary relative">15<span
+                                class="absolute bottom-1.5 h-1 w-1 rounded-full bg-accent"></span></div>
+                    </button>
+                    <button class="h-12 w-full text-text-light dark:text-text-dark text-sm font-medium leading-normal">
+                        <div class="flex size-full items-center justify-center rounded-full">16</div>
+                    </button>
+                    <button class="h-12 w-full text-text-light dark:text-text-dark text-sm font-medium leading-normal">
+                        <div class="flex size-full items-center justify-center rounded-full">17</div>
+                    </button>
+                    <button class="h-12 w-full text-text-light dark:text-text-dark text-sm font-medium leading-normal">
+                        <div class="flex size-full items-center justify-center rounded-full">18</div>
+                    </button>
+                    <button class="h-12 w-full text-text-light dark:text-text-dark text-sm font-medium leading-normal">
+                        <div class="flex size-full items-center justify-center rounded-full">19</div>
+                    </button>
+                    <button class="h-12 w-full text-white text-sm font-medium leading-normal">
+                        <div class="flex size-full items-center justify-center rounded-full bg-primary relative">20<span
+                                class="absolute bottom-1.5 h-1 w-1 rounded-full bg-accent"></span></div>
+                    </button>
+                    <button class="h-12 w-full text-text-light dark:text-text-dark text-sm font-medium leading-normal">
+                        <div class="flex size-full items-center justify-center rounded-full">21</div>
+                    </button>
+                    <button class="h-12 w-full text-text-light dark:text-text-dark text-sm font-medium leading-normal">
+                        <div class="flex size-full items-center justify-center rounded-full">22</div>
+                    </button>
+                    <button class="h-12 w-full text-text-light dark:text-text-dark text-sm font-medium leading-normal">
+                        <div class="flex size-full items-center justify-center rounded-full">23</div>
+                    </button>
+                    <button class="h-12 w-full text-text-light dark:text-text-dark text-sm font-medium leading-normal">
+                        <div class="flex size-full items-center justify-center rounded-full">24</div>
+                    </button>
+                    <button class="h-12 w-full text-text-light dark:text-text-dark text-sm font-medium leading-normal">
+                        <div class="flex size-full items-center justify-center rounded-full">25</div>
+                    </button>
+                    <button class="h-12 w-full text-text-light dark:text-text-dark text-sm font-medium leading-normal">
+                        <div class="flex size-full items-center justify-center rounded-full">26</div>
+                    </button>
+                    <button class="h-12 w-full text-text-light dark:text-text-dark text-sm font-medium leading-normal">
+                        <div class="flex size-full items-center justify-center rounded-full">27</div>
+                    </button>
+                    <button class="h-12 w-full text-text-light dark:text-text-dark text-sm font-medium leading-normal">
+                        <div class="flex size-full items-center justify-center rounded-full">28</div>
+                    </button>
+                    <button class="h-12 w-full text-text-light dark:text-text-dark text-sm font-medium leading-normal">
+                        <div class="flex size-full items-center justify-center rounded-full">29</div>
+                    </button>
+                    <button class="h-12 w-full text-text-light dark:text-text-dark text-sm font-medium leading-normal">
+                        <div class="flex size-full items-center justify-center rounded-full">30</div>
+                    </button>
+                    <button class="h-12 w-full text-text-light dark:text-text-dark text-sm font-medium leading-normal">
+                        <div class="flex size-full items-center justify-center rounded-full">31</div>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="flex gap-3 p-4 overflow-x-auto">
+            <button
+                class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-primary/20 dark:bg-primary/30 px-3">
+                <p class="text-primary dark:text-white text-sm font-medium leading-normal">All</p>
+            </button>
+            <button
+                class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-background-light dark:bg-background-dark border border-text-light/20 dark:border-text-dark/20 px-3">
+                <p class="text-text-light dark:text-text-dark text-sm font-medium leading-normal">Music</p>
+            </button>
+            <button
+                class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-background-light dark:bg-background-dark border border-text-light/20 dark:border-text-dark/20 px-3">
+                <p class="text-text-light dark:text-text-dark text-sm font-medium leading-normal">Art</p>
+            </button>
+            <button
+                class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-background-light dark:bg-background-dark border border-text-light/20 dark:border-text-dark/20 px-3">
+                <p class="text-text-light dark:text-text-dark text-sm font-medium leading-normal">Literature</p>
+            </button>
+            <button
+                class="flex h-8 shrink-0 items-center justify-center gap-x-2 rounded-lg bg-background-light dark:bg-background-dark border border-text-light/20 dark:border-text-dark/20 px-3">
+                <p class="text-text-light dark:text-text-dark text-sm font-medium leading-normal">Workshops</p>
+            </button>
+        </div>
+        <div class="px-4 space-y-4 pb-8">
+            <div
+                class="flex items-center gap-4 bg-background-light dark:bg-background-dark min-h-[72px] py-2 justify-between">
+                <div class="flex items-center gap-4">
+                    <div class="bg-center bg-no-repeat aspect-square bg-cover rounded-lg size-14"
+                        data-alt="people dancing the pizzica, a traditional Salento folk dance"
+                        style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBOR9mnkDHdeey4OjwZPF_SjNL0NjRXKNWTH4BkkuiVi34BmB5ZjYR2480ex62A46q9oTsichQYgplwKfeen7MfTFhM-0ZhlsOz1OO38hejyNrOhGeEfwf76m2ENP6D__ITyutzhQlQ4qLrLGu_LCpNLMRnA-UY5_8rfXPLhit4qSpk6JiETc16sTt5Cm0TgENpyTKNDdCw1YL49F3IWjUmG0K4bLck92AzJjRNbp_WbUfe-Mo34r3NLDseTvogVl-lJjbZOYaxNMvS");'>
+                    </div>
+                    <div class="flex flex-col justify-center">
+                        <p
+                            class="text-text-light dark:text-text-dark text-base font-medium leading-normal line-clamp-1">
+                            Notte della Taranta Concert</p>
+                        <p
+                            class="text-text-light/70 dark:text-text-dark/70 text-sm font-normal leading-normal line-clamp-2">
+                            August 15, 2024 - 9:00 PM</p>
+                    </div>
+                </div>
+                <div class="shrink-0"><button
+                        class="text-primary dark:text-primary text-sm font-medium leading-normal">View</button></div>
+            </div>
+            <div
+                class="flex items-center gap-4 bg-background-light dark:bg-background-dark min-h-[72px] py-2 justify-between">
+                <div class="flex items-center gap-4">
+                    <div class="bg-center bg-no-repeat aspect-square bg-cover rounded-lg size-14"
+                        data-alt="a person reading a book of poetry in a cozy setting"
+                        style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCNF4Ts4O_OY7L9Yp3rsK6pMPs8ETieJqGRUi_sg9RM5ZJUeJlSJSa2VYt0OSTAisrA2n6-Gp9SYL1pHCvxsP-9kYCeiuhsQrIYdNGMORF2apmtzYMwf_6WXf1Jv8B1mOOceHQowXfUaIPnTK6tcLSt7V1a8YCL8t4xZ5isyCXeaPIqasFn_MUH6e5sJe3KKlFyT_xx1cQNcz-uKXBmmQEBnIxB8TxhQvzlQIue6o-yazoYG_5rERnud8XaI8Yzxvigzx2rB7RxMLVV");'>
+                    </div>
+                    <div class="flex flex-col justify-center">
+                        <p
+                            class="text-text-light dark:text-text-dark text-base font-medium leading-normal line-clamp-1">
+                            Poetry Reading with Local Authors</p>
+                        <p
+                            class="text-text-light/70 dark:text-text-dark/70 text-sm font-normal leading-normal line-clamp-2">
+                            August 20, 2024 - 7:00 PM</p>
+                    </div>
+                </div>
+                <div class="shrink-0"><button
+                        class="text-primary dark:text-primary text-sm font-medium leading-normal">View</button></div>
+            </div>
+            <div
+                class="flex items-center gap-4 bg-background-light dark:bg-background-dark min-h-[72px] py-2 justify-between">
+                <div class="flex items-center gap-4">
+                    <div class="bg-center bg-no-repeat aspect-square bg-cover rounded-lg size-14"
+                        data-alt="hands shaping clay on a potter's wheel"
+                        style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBGMmgKttNdSdu3Sgv8ds4C5BhFfyyIivvPOrs32Tc_C4bGHxJK-XP2Mh7M-6M9FXd36OZ6jdvRaVtWLZYU8KNE0Ob8W9RnAakYYN-jZPd8aLOg2hltTibmVdICHCsvZ76T2MtpZZpbaUqoIifTX0szSHzYSt_xSUJ8kenT5oPkRX5cTBhzyl7H-e67HprkjwgYIMTsXUD2gKnpqkGMGtU5brPQ9bxL4uiYUkURQqx11OdLBm8u-UkrOlUiqvjC4ayRaQBzyxigKC_e");'>
+                    </div>
+                    <div class="flex flex-col justify-center">
+                        <p
+                            class="text-text-light dark:text-text-dark text-base font-medium leading-normal line-clamp-1">
+                            Salento Pottery Workshop</p>
+                        <p
+                            class="text-text-light/70 dark:text-text-dark/70 text-sm font-normal leading-normal line-clamp-2">
+                            August 25, 2024 - 10:00 AM</p>
+                    </div>
+                </div>
+                <div class="shrink-0"><button
+                        class="text-primary dark:text-primary text-sm font-medium leading-normal">View</button></div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

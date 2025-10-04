@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Our Partners</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&amp;display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500&amp;display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+    <script>tailwind.config = { darkMode: "class", theme: { extend: { colors: { primary: "#a8008e", "background-light": "#f8f5f8", "background-dark": "#230f20", "text-light": "#1b130d", "text-dark": "#f8f7f6", "text-muted-light": "#9a6c4c", "text-muted-dark": "#a8a29e", "surface-light": "#f3ece7", "surface-dark": "#3f3a36" }, fontFamily: { display: "Newsreader", body: ["Noto Sans", "sans-serif"] }, borderRadius: { DEFAULT: "0.25rem", lg: "0.5rem", xl: "0.75rem", full: "9999px" } } } };</script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings:
+                'FILL' 0,
+                'wght' 400,
+                'GRAD' 0,
+                'opsz' 24
+        }
+    </style>
+    <style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark font-body">
+    <div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+        <!-- Top App Bar -->
+        <div
+            class="flex items-center bg-background-light dark:bg-background-dark p-4 pb-2 justify-between sticky top-0 z-10">
+            <div class="text-text-light dark:text-text-dark flex size-12 shrink-0 items-center justify-center">
+                <span class="material-symbols-outlined">arrow_back</span>
+            </div>
+            <h2
+                class="text-text-light dark:text-text-dark text-lg font-display font-bold leading-tight tracking-[-0.015em] flex-1 text-center">
+                I Nostri Sostenitori</h2>
+            <div class="flex size-12 shrink-0 items-center"></div>
+        </div>
+        <!-- Search Bar -->
+        <div class="px-4 py-3 bg-background-light dark:bg-background-dark">
+            <label class="flex flex-col min-w-40 h-12 w-full">
+                <div class="flex w-full flex-1 items-stretch rounded-lg h-full">
+                    <div
+                        class="text-text-muted-light dark:text-text-muted-dark flex border-none bg-surface-light dark:bg-surface-dark items-center justify-center pl-4 rounded-l-lg border-r-0">
+                        <span class="material-symbols-outlined">search</span>
+                    </div>
+                    <input
+                        class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-text-light dark:text-text-dark focus:outline-0 focus:ring-0 border-none bg-surface-light dark:bg-surface-dark focus:border-none h-full placeholder:text-text-muted-light dark:placeholder:text-text-muted-dark px-4 rounded-l-none border-l-0 pl-2 text-base font-normal leading-normal"
+                        placeholder="Search for a partner" value="" />
+                </div>
+            </label>
+        </div>
+        <!-- Body Text -->
+        <p class="text-text-light dark:text-text-dark text-base font-normal leading-normal pb-3 pt-1 px-4 font-body">We
+            are grateful for the support of our partners who help us promote the culture of Salento.</p>
+        <!-- Image Grid -->
+        <div class="grid grid-cols-[repeat(auto-fit,minmax(158px,1fr))] gap-4 p-4">
+            <div class="flex flex-col gap-3 pb-3">
+                <div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-xl bg-surface-light dark:bg-surface-dark flex items-center justify-center"
+                    data-alt="Logo of Partner 1, a stylized letter A in a circle">
+                    <img alt="Partner 1 Logo" class="h-16 w-16"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuAQCWnMbE9Uv7OfIdMBxe73o9xI8Vu8xaeT_am9JQJmUPcEpDnxiJzG7M6OPnvaQCyP-CA73SeJJpTGcYoOGL7Yr78bMWZ1tBSr9_RyBAIGuPmM4y6VxdWsw56PV0WQaYdzp1J1qppxwRbiG6c_Ol3nicNO2rk4xEhdYbITfJy0ftO6VfRlYH9xnjeKWSTbvDUdjOk8OZYfruYjZ3csTU-ZqfTvvm7FR1-9ENDS3c8i0DZwsXuvBEN8DkwnDP5_RKrGMraByYvdYCZN" />
+                </div>
+                <div>
+                    <p class="text-text-light dark:text-text-dark text-base font-display font-medium leading-normal">
+                        Partner 1</p>
+                    <p
+                        class="text-text-muted-light dark:text-text-muted-dark text-sm font-body font-normal leading-normal">
+                        A brief description of Partner 1's collaboration.</p>
+                </div>
+            </div>
+            <div class="flex flex-col gap-3 pb-3">
+                <div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-xl bg-surface-light dark:bg-surface-dark flex items-center justify-center"
+                    data-alt="Logo of Partner 2, an abstract shape resembling a wave">
+                    <img alt="Partner 2 Logo" class="h-16 w-16"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuC2ZV145DG-C2C3cpQJeekdvuFeXQfR_k10at2kbJwVrhSu9gOEvcSAk-B6AS6Un6FqU9Dz90uigOaOaY-QemjEC6Vm0mzafe8Gm0J0leTSInUOTa6v0pioLqudW5T53bVynvkMwe7tNFQNDV3uIZvgB-7ZFx98Ay38NC1laZ4sHLBKGxr7FXfPIkkHoM0045aBQEZLoaRxjfGQtPxyoWTqfBM46cf5JTV2OkqvQ-uRHvzAg24QzBH6UIRHzHFoKqOT-O3XNEj7e7-Z" />
+                </div>
+                <div>
+                    <p class="text-text-light dark:text-text-dark text-base font-display font-medium leading-normal">
+                        Partner 2</p>
+                    <p
+                        class="text-text-muted-light dark:text-text-muted-dark text-sm font-body font-normal leading-normal">
+                        A brief description of Partner 2's collaboration.</p>
+                </div>
+            </div>
+            <div class="flex flex-col gap-3 pb-3">
+                <div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-xl bg-surface-light dark:bg-surface-dark flex items-center justify-center"
+                    data-alt="Logo of Partner 3, a simple geometric mountain icon">
+                    <img alt="Partner 3 Logo" class="h-16 w-16"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuApE23l9eOQqssYaG9cDU8FTo9WCMLQkp_slhNv7krvdVv49LaSnCQs6bZI8HcYOdrkVg_80GeIXTX_-SlGUllkmJrDMw4eL0p6Lc4DA8H9noLGaLd_2olScVAlqLbmGgEyZtYp-Q3BYHAs9jbmH2fplfV3TEEht63Td4LP17UO_lqrODXGezWbg8sVZ7pVR3ziF50KGZH0BHdaJFb4v64RK7bWz68buQltfe4-RV_BEh5VzmDBPCv9a4YEJLzfjXbHlvDNONAkGGSA" />
+                </div>
+                <div>
+                    <p class="text-text-light dark:text-text-dark text-base font-display font-medium leading-normal">
+                        Partner 3</p>
+                    <p
+                        class="text-text-muted-light dark:text-text-muted-dark text-sm font-body font-normal leading-normal">
+                        A brief description of Partner 3's collaboration.</p>
+                </div>
+            </div>
+            <div class="flex flex-col gap-3 pb-3">
+                <div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-xl bg-surface-light dark:bg-surface-dark flex items-center justify-center"
+                    data-alt="Logo of Partner 4, featuring a stylized sun">
+                    <img alt="Partner 4 Logo" class="h-16 w-16"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuAe-MLlHEyOJkxtwmOQDkBTJOxVOk9zwY5CKryIYwCtIBEwuhjBfKPogHED9jafJa1paf_qA0eoxN7IyV1PLB2NeMkO4Hfcoj4-MD2PfB3JUTE0jpTTagx5MydMYd2IzB-wSYqi-0e2qZT6opV-uPQEJYVNsRbo6nhpqZoAFQeOHi4UhPqYlt9K87Xyg5O8PQgu9aXfnBTwpdUdgaqJQOel_8IuMR45ZOwuQYm-UzimmrzDdfHEnIlbGXpnk9ZGfWW4Q2umDAcKa9Fn" />
+                </div>
+                <div>
+                    <p class="text-text-light dark:text-text-dark text-base font-display font-medium leading-normal">
+                        Partner 4</p>
+                    <p
+                        class="text-text-muted-light dark:text-text-muted-dark text-sm font-body font-normal leading-normal">
+                        A brief description of Partner 4's collaboration.</p>
+                </div>
+            </div>
+            <div class="flex flex-col gap-3 pb-3">
+                <div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-xl bg-surface-light dark:bg-surface-dark flex items-center justify-center"
+                    data-alt="Logo of Partner 5, an olive branch illustration">
+                    <img alt="Partner 5 Logo" class="h-16 w-16"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuAymv2MIMYj1Hw8T1MZDWVlcjrkFIPd7sQpr8xPrvIUynkEZAMjA-pRE-gKH8_kEjB6JfyiUVF6KtQrH5UvWav9jivtAUXbdDpUw-wvfmfGMdg-m5OTYWgX2u4iGRSC4MAbAh7SQA9avAf5C-ZV8NwOmiOTEWFjGMdmPl11sV6uPdJbwT9Fl9MpchBqwVVN-wMkNFXzBxkpbqWzKy-Ds5x328GnjLzd9k61GetnV_9QUyPqNBuChRx9lUoOpr0xh7azKLG70EZM4sTx" />
+                </div>
+                <div>
+                    <p class="text-text-light dark:text-text-dark text-base font-display font-medium leading-normal">
+                        Partner 5</p>
+                    <p
+                        class="text-text-muted-light dark:text-text-muted-dark text-sm font-body font-normal leading-normal">
+                        A brief description of Partner 5's collaboration.</p>
+                </div>
+            </div>
+            <div class="flex flex-col gap-3 pb-3">
+                <div class="w-full bg-center bg-no-repeat aspect-square bg-cover rounded-xl bg-surface-light dark:bg-surface-dark flex items-center justify-center"
+                    data-alt="Logo of Partner 6, a text-based logo with elegant typography">
+                    <img alt="Partner 6 Logo" class="h-16 w-16"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuDwj23Xqt75TH2ihC4qkvUOAyLuSa3FhG014WeRQfVkk_lxOPj3yg0L-NB0AWWukpJRPuLuLyYTck-_HiSpz5EDoOCqTB0A5IwFEz-nHtVJIUW-l34sxb-q9jRcFdzTJ6kV7hYcIQPq2pIujeywuncEvMXGpcMEg-M_vgfByLEC88kBqdAMsTMrZCTJsjkLF6-coAOdHD7Gs8AjAfYK68twPPpwWEpqiDwCcSBj4wzk-fs0WTKNCAx0N-lYjdlgjNOkerDDEgI6aYGt" />
+                </div>
+                <div>
+                    <p class="text-text-light dark:text-text-dark text-base font-display font-medium leading-normal">
+                        Partner 6</p>
+                    <p
+                        class="text-text-muted-light dark:text-text-muted-dark text-sm font-body font-normal leading-normal">
+                        A brief description of Partner 6's collaboration.</p>
+                </div>
+            </div>
+        </div>
+        <!-- Spacer to push nav bar to bottom -->
+        <div class="flex-grow"></div>
+        <!-- Bottom Nav Bar -->
+        <div
+            class="flex gap-2 border-t border-surface-light dark:border-surface-dark bg-background-light dark:bg-background-dark px-4 pb-3 pt-2 sticky bottom-0 z-10">
+            <a class="flex flex-1 flex-col items-center justify-end gap-1 text-text-muted-light dark:text-text-muted-dark"
+                href="#">
+                <div class="flex h-8 items-center justify-center"><span class="material-symbols-outlined">home</span>
+                </div>
+                <p class="text-xs font-medium leading-normal tracking-[0.015em]">Home</p>
+            </a>
+            <a class="flex flex-1 flex-col items-center justify-end gap-1 text-text-muted-light dark:text-text-muted-dark"
+                href="#">
+                <div class="flex h-8 items-center justify-center"><span
+                        class="material-symbols-outlined">calendar_today</span></div>
+                <p class="text-xs font-medium leading-normal tracking-[0.015em]">Events</p>
+            </a>
+            <a class="flex flex-1 flex-col items-center justify-end gap-1 text-text-muted-light dark:text-text-muted-dark"
+                href="#">
+                <div class="flex h-8 items-center justify-center"><span class="material-symbols-outlined">map</span>
+                </div>
+                <p class="text-xs font-medium leading-normal tracking-[0.015em]">Map</p>
+            </a>
+            <a class="flex flex-1 flex-col items-center justify-end gap-1 rounded-full text-primary" href="#">
+                <div class="flex h-8 items-center justify-center"><span class="material-symbols-outlined"
+                        style="font-variation-settings: 'FILL' 1;">groups</span></div>
+                <p class="text-xs font-medium leading-normal tracking-[0.015em]">Partners</p>
+            </a>
+            <a class="flex flex-1 flex-col items-center justify-end gap-1 text-text-muted-light dark:text-text-muted-dark"
+                href="#">
+                <div class="flex h-8 items-center justify-center"><span class="material-symbols-outlined">info</span>
+                </div>
+                <p class="text-xs font-medium leading-normal tracking-[0.015em]">About Us</p>
+            </a>
+        </div>
+    </div>
+</body>
+
+</html>

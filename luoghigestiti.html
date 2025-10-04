@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Our Locations - A Cor Non Si Comanda</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&amp;family=Open+Sans:ital,wght@0,300..800;1,300..800&amp;display=swap"
+        rel="stylesheet" />
+    <script>tailwind.config = { darkMode: "class", theme: { extend: { colors: { primary: "#a8008e", secondary: "#5C6B5A", accent: "#FFD700", "background-light": "#f8f5f8", "background-dark": "#230f20" }, fontFamily: { display: "Newsreader", sans: ["Open Sans", "sans-serif"] }, borderRadius: { DEFAULT: "0.25rem", lg: "0.5rem", xl: "0.75rem", full: "9999px" } } } };</script>
+    <style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+    <style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+    <style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark font-sans">
+    <div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+        <div
+            class="flex items-center bg-background-light dark:bg-background-dark p-4 pb-2 justify-between sticky top-0 z-10">
+            <div class="flex size-12 shrink-0 items-center justify-center">
+                <a class="flex items-center justify-center" href="#">
+                    <span class="material-symbols-outlined text-stone-800 dark:text-stone-200">arrow_back</span>
+                </a>
+            </div>
+            <h2
+                class="text-stone-800 dark:text-stone-200 text-2xl font-display font-bold leading-tight flex-1 text-center">
+                Luoghi gestiti</h2>
+            <div class="flex w-12 items-center justify-end">
+                <button
+                    class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 bg-transparent text-stone-800 dark:text-stone-200 gap-2 text-base font-bold leading-normal tracking-[0.015em] min-w-0 p-0">
+                    <span class="material-symbols-outlined">search</span>
+                </button>
+            </div>
+        </div>
+        <div class="flex px-4 py-3 bg-background-light dark:bg-background-dark sticky top-[72px] z-10">
+            <div
+                class="flex h-10 flex-1 items-center justify-center rounded-lg bg-stone-200/50 dark:bg-stone-800/50 p-1">
+                <label
+                    class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-lg px-2 has-[:checked]:bg-background-light dark:has-[:checked]:bg-background-dark has-[:checked]:shadow-[0_0_4px_rgba(0,0,0,0.1)] has-[:checked]:text-primary dark:has-[:checked]:text-primary text-stone-500 dark:text-stone-400 text-sm font-medium leading-normal">
+                    <span class="truncate">List View</span>
+                    <input checked="" class="invisible w-0" name="view-toggle" type="radio" value="List View" />
+                </label>
+                <label
+                    class="flex cursor-pointer h-full grow items-center justify-center overflow-hidden rounded-lg px-2 has-[:checked]:bg-background-light dark:has-[:checked]:bg-background-dark has-[:checked]:shadow-[0_0_4px_rgba(0,0,0,0.1)] has-[:checked]:text-primary dark:has-[:checked]:text-primary text-stone-500 dark:text-stone-400 text-sm font-medium leading-normal">
+                    <span class="truncate">Map View</span>
+                    <input class="invisible w-0" name="view-toggle" type="radio" value="Map View" />
+                </label>
+            </div>
+        </div>
+        <div class="flex-grow p-4 space-y-4 pb-40">
+            <div class="p-4 @container bg-background-light dark:bg-background-dark rounded-xl shadow-sm">
+                <div class="flex flex-col items-stretch justify-start rounded-lg @xl:flex-row @xl:items-start">
+                    <div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-lg"
+                        data-alt="A sunlit photo of the historic Castello de' Monti."
+                        style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDlGKTlOZwnoZ-fIVowRSIwyiQsVKLg1eXbRxhwKKKA2f3f1FRbeumuoOoCxmqSPIqt8dlx4zzyhyKWqw3rXVJc46QGbRF6bbxA0PrOY3fr2elvWXJ21akafAFD6sS5S6W4ljBPzo8F5hYW1VWYPUWeCMF0OxOttoI3XM8bfB_Mi_a-sTCWyoXm6SCsw5HYXW_Z2m1vBbDlN7HeaRHB_WgZO0GKhGsAGEp9bys-GWPeCcrIlBWgl4jCIX26IdsCDzULMCSYAnimAxvW");'>
+                    </div>
+                    <div class="flex w-full min-w-72 grow flex-col items-stretch justify-center gap-2 py-4 @xl:px-4">
+                        <p class="text-stone-800 dark:text-stone-200 text-xl font-display font-bold leading-tight">
+                            Castello de' Monti</p>
+                        <div class="flex items-center gap-3 justify-between">
+                            <p class="text-stone-500 dark:text-stone-400 text-base font-normal leading-normal">Historic
+                                Castle</p>
+                            <button
+                                class="flex min-w-[40px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 w-10 bg-transparent text-primary text-sm font-medium leading-normal border border-primary/50 hover:bg-primary/10">
+                                <span class="material-symbols-outlined">favorite_border</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="p-4 @container bg-background-light dark:bg-background-dark rounded-xl shadow-sm">
+                <div class="flex flex-col items-stretch justify-start rounded-lg @xl:flex-row @xl:items-start">
+                    <div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-lg"
+                        data-alt="Interior view of Chiesa Madre di San Nicola with intricate details."
+                        style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCOLC1smu2SEWE9NQN5rU-vf5UcI28xfnhQUAZO5WWwUB9p3pjnA8ygv3bduqsO4UojndzUJs56QlELmMA1eVS3mGy3y0hwN85zvykifK5o4fVvAkxb0eOCKnQ5HjWvFAT_titIYu4XPOmzCAzIUil-BfN46jC9VrEKMeXnYe8b2-vCo_qkV42k0YY9Ij_vtiW5POb9R-N3DkTR_l3gQTe81yJ_kDeLij749uG4woYhUUon7rb8MZS0PaTLjADjCuH_CxIsgjfsK0G6");'>
+                    </div>
+                    <div class="flex w-full min-w-72 grow flex-col items-stretch justify-center gap-2 py-4 @xl:px-4">
+                        <p class="text-stone-800 dark:text-stone-200 text-xl font-display font-bold leading-tight">
+                            Chiesa Madre di San Nicola</p>
+                        <div class="flex items-center gap-3 justify-between">
+                            <p class="text-stone-500 dark:text-stone-400 text-base font-normal leading-normal">Artisan
+                                Workshop</p>
+                            <button
+                                class="flex min-w-[40px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 w-10 bg-primary/10 text-primary text-sm font-medium leading-normal border border-primary/50">
+                                <span class="material-symbols-outlined">favorite</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="p-4 @container bg-background-light dark:bg-background-dark rounded-xl shadow-sm">
+                <div class="flex flex-col items-stretch justify-start rounded-lg @xl:flex-row @xl:items-start">
+                    <div class="w-full bg-center bg-no-repeat aspect-video bg-cover rounded-lg"
+                        data-alt="Olive groves stretching across the Salento countryside."
+                        style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB2uXl8p-je3RJ-auGqdqbR_KZoQZDlvwJfx0R2Fs1p2CxNb1hSZeFOFFyqI1QuxuLgUb_cw8l3TYM-Ss_9mPRT59GvHL_rsSMYdy-3JdBq21dtzDJLHoXlhQ4AAJuyJRBiHI3vnpvmp3OfY4cj9QvDbkWz0g0iGog2e0S6202NTR_XOQrKCr3N69j7EphyG4glQLzUWA_NvwaE-D3vJzsxZQjBZPn5QkswWAIeDixxI5XdeWogquY1tT3XxjPjZkl5rMHBbFG39h10");'>
+                    </div>
+                    <div class="flex w-full min-w-72 grow flex-col items-stretch justify-center gap-2 py-4 @xl:px-4">
+                        <p class="text-stone-800 dark:text-stone-200 text-xl font-display font-bold leading-tight">
+                            Uliveti del Salento</p>
+                        <div class="flex items-center gap-3 justify-between">
+                            <p class="text-stone-500 dark:text-stone-400 text-base font-normal leading-normal">Natural
+                                Landscape</p>
+                            <button
+                                class="flex min-w-[40px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 w-10 bg-transparent text-primary text-sm font-medium leading-normal border border-primary/50 hover:bg-primary/10">
+                                <span class="material-symbols-outlined">favorite_border</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="fixed bottom-24 left-1/2 -translate-x-1/2 z-20">
+            <button
+                class="flex min-w-[48px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-14 bg-primary text-white gap-2 text-lg font-bold leading-normal tracking-[0.015em] min-w-48 shadow-lg shadow-primary/40 px-6">
+                <span class="material-symbols-outlined">directions</span>
+                <span class="truncate">Get Direction</span>
+            </button>
+        </div>
+        <div
+            class="fixed bottom-0 left-0 right-0 h-20 bg-background-light dark:bg-background-dark border-t border-stone-200 dark:border-stone-700/50 shadow-[0_-1px_3px_rgba(0,0,0,0.05)] z-20">
+            <div class="grid h-full grid-cols-5">
+                <a class="flex flex-col items-center justify-center gap-1 text-stone-500 dark:text-stone-400" href="#">
+                    <span class="material-symbols-outlined text-2xl">home</span>
+                    <span class="text-xs font-medium">Home</span>
+                </a>
+                <a class="flex flex-col items-center justify-center gap-1 text-stone-500 dark:text-stone-400" href="#">
+                    <span class="material-symbols-outlined text-2xl">info</span>
+                    <span class="text-xs font-medium">Chi siamo</span>
+                </a>
+                <a class="flex flex-col items-center justify-center gap-1 text-stone-500 dark:text-stone-400" href="#">
+                    <span class="material-symbols-outlined text-2xl">event</span>
+                    <span class="text-xs font-medium">Eventi</span>
+                </a>
+                <a class="flex flex-col items-center justify-center gap-1 text-stone-500 dark:text-stone-400" href="#">
+                    <span class="material-symbols-outlined text-2xl">photo_camera</span>
+                    <span class="text-xs font-medium">Galleria</span>
+                </a>
+                <a class="flex flex-col items-center justify-center gap-1 text-primary dark:text-primary" href="#">
+                    <span class="material-symbols-outlined text-2xl">place</span>
+                    <span class="text-xs font-bold">Luoghi</span>
+                </a>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

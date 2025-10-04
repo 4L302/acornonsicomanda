@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Event Details</title>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script>tailwind.config = { darkMode: "class", theme: { extend: { colors: { primary: "#a8008e", "background-light": "#f8f5f8", "background-dark": "#230f20" }, fontFamily: { display: "Newsreader", sans: ["Noto Sans", "sans-serif"] }, borderRadius: { DEFAULT: "0.25rem", lg: "0.5rem", xl: "0.75rem", full: "9999px" } } } };</script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings:
+                'FILL' 0,
+                'wght' 400,
+                'GRAD' 0,
+                'opsz' 24
+        }
+    </style>
+    <style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+    <style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark font-sans">
+    <div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden pb-20">
+        <div
+            class="flex items-center bg-background-light dark:bg-background-dark p-4 pb-2 justify-between sticky top-0 z-10">
+            <div class="flex size-12 shrink-0 items-center">
+                <button
+                    class="flex items-center justify-center rounded-full h-10 w-10 text-stone-800 dark:text-stone-200">
+                    <span class="material-symbols-outlined">arrow_back</span>
+                </button>
+            </div>
+            <h2
+                class="text-stone-800 dark:text-stone-200 text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center font-display">
+                Notte della Taranta</h2>
+            <div class="flex w-12 items-center justify-end">
+                <button
+                    class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-full h-10 w-10 text-stone-800 dark:text-stone-200">
+                    <span class="material-symbols-outlined">share</span>
+                </button>
+            </div>
+        </div>
+        <div class="@container">
+            <div class="@[480px]:px-4 @[480px]:py-3">
+                <div class="w-full bg-center bg-no-repeat bg-cover flex flex-col justify-end overflow-hidden @[480px]:rounded-xl min-h-80"
+                    data-alt="A vibrant night festival with a large crowd and stage lights."
+                    style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC2HpukBNrFzNnJLmnypOVdaeoY1ajXehh7y2O1kcjQDjDtYy38A7Qa-MfiWJqDsBU4ssazgJdYu5k3J1a7W2O_t53kS3vYRMvp8PKOq6A26DHTo_uDiHeiEYFr14kC5cT0_3YIultVq6RVJJk1fpmPjSEt_jViViGQqd6AV8-TbDX-mHNeyzNlmMEIhBrpaoqvG_-aQtkiXBSmafFPp_ke68yNzBU4Nhct7WW9Zc3BnNO7gghRSijEolDggBLZXWRAYlqIILds3xKo");'>
+                </div>
+            </div>
+        </div>
+        <div class="p-4">
+            <h1 class="text-3xl font-bold font-display text-stone-900 dark:text-stone-100">Notte della Taranta</h1>
+            <p class="text-stone-600 dark:text-stone-400 mt-1 font-sans">The biggest festival in Italy</p>
+        </div>
+        <div class="px-4 space-y-4">
+            <div class="flex items-center gap-4">
+                <div
+                    class="text-stone-800 dark:text-stone-200 flex items-center justify-center rounded-lg bg-stone-200 dark:bg-stone-800 shrink-0 size-10">
+                    <span class="material-symbols-outlined">calendar_today</span>
+                </div>
+                <p
+                    class="text-stone-800 dark:text-stone-200 text-base font-normal leading-normal flex-1 truncate font-sans">
+                    Saturday, August 15th, 9:00 PM</p>
+            </div>
+            <div class="flex items-center gap-4">
+                <div
+                    class="text-stone-800 dark:text-stone-200 flex items-center justify-center rounded-lg bg-stone-200 dark:bg-stone-800 shrink-0 size-10">
+                    <span class="material-symbols-outlined">location_on</span>
+                </div>
+                <p
+                    class="text-stone-800 dark:text-stone-200 text-base font-normal leading-normal flex-1 truncate font-sans">
+                    Piazza Duomo, Lecce</p>
+            </div>
+        </div>
+        <div class="p-4 mt-2">
+            <p class="text-stone-700 dark:text-stone-300 font-sans leading-relaxed">
+                The Notte della Taranta is a music festival in Salento, Apulia, Italy. The festival's final concert is
+                held in Melpignano and is attended by up to 500,000 people. It is the biggest music festival in Italy.
+                <a class="text-primary font-bold" href="#">Read More</a>
+            </p>
+        </div>
+        <div class="px-4">
+            <h2 class="text-2xl font-bold font-display text-stone-900 dark:text-stone-100">Gallery</h2>
+        </div>
+        <div class="flex gap-3 overflow-x-auto p-4 scrollbar-hide">
+            <img class="rounded-lg h-32 w-48 object-cover"
+                data-alt="Dancers in traditional costumes performing at night."
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuAvwZNwGSP0lWVEXDCv1fOLZkv7DbOg8CbVwAjHz4WVPOC021mEwnkpg3veuu82Nm2iOuQTR23rWwl21yCJFkkEn3MldRFfhNYtXNbcBcC_JEWBZGafSgsvgfRBVntCEAm46b4ZkGXfqZ57bfjjjZpIigPBuwVgxFQrImR1cRSyJRZ4a9irEVnVtG-wseENrLqUk4VIxK7Bm2nCXuTxWBsFnCcNCAH2owHthg1QvVDJFl0oxugxq6Mf50rR3GOCvrS4FCBmBs5hbOkk" />
+            <img class="rounded-lg h-32 w-48 object-cover" data-alt="A close-up of a tambourine being played."
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDh3OfO8oNtbGsVTsKES43Vz3d0_7Kdqp8NYSQfk8p4KIajYmBR7kkAzjKWdk7i-NaLg8ySuU1jELckEC5KiJ4RKM_XOIGhPKImDut5ygSVKfRZSMUYQKWpQtv0aw_-keDqgB9jYZtfgfvtZ2v0BHotjclkXU-l6u7rVvGMbuMWjq1V8WULRcV-bMr2kIN9T-Hf9uEtdi1YgpUMmjBT0X31XpPFGYfVyXLYZXLh0qptdF8oWFRDdV3dkWazNKrgOudlgC_21UDV2m0m" />
+            <img class="rounded-lg h-32 w-48 object-cover" data-alt="A wide shot of the concert stage with performers."
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDKsrSHlBGjxqW9xH3nVMpJny6CcFR10meIM8fOvra5yvgHHkfS21f3xLv8aa5ahhfX1wMIMC2Z4N_9Jibe_ZRQCZTf5igZbsJUI4S79k7MdJh4nMkseCqoJP7I6od4poTIOAwvIMYTxKVIsWW58JdYmrcspLToUuCB89VaDA2Pm8RvJX7Dzuzw2-rVnBlLccVTTUpiliZ9xM0GYu39RmKx1ps4R2w-RKi3Zpc3-qCRGbc3_JYm6dvgPUYbO55PekaKZAGUgBEnaTUu" />
+            <img class="rounded-lg h-32 w-48 object-cover"
+                data-alt="A brightly lit street in a Salento town during the festival."
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCKpFukzIa6_UaXqZzPVorZNDdg5AGqE9Jl2JktGzeSgnk_KNX7mnLgp0uuieIHhmIXByMB7QiQk2gsVHQ9rmzyP6GlEyzUhJ8bpQu6LvmIN_LjD_ZdjfU5csdrz0XhviR3dKv47rQfFL9o7CD5CqmJzpZXtOQCNqoBNSw_j7J1qto5i5xFWIA4ggh6iaKgez_KpqGZqnmjyn-cc5-ji35xJe-75DxVCLUqtl_EEUBQEs8VHLpUfEnNg5Xvxv-wNQRKKjHEdx-BXtSQ" />
+        </div>
+        <div class="px-4 py-6">
+            <button
+                class="w-full h-12 bg-primary text-white font-bold rounded-lg flex items-center justify-center gap-2 font-sans">
+                <span class="material-symbols-outlined">add_circle_outline</span>
+                Add to Calendar
+            </button>
+        </div>
+        <div class="px-4 pb-4">
+            <h2 class="text-2xl font-bold font-display text-stone-900 dark:text-stone-100 mb-3">Related Events</h2>
+            <div class="space-y-3">
+                <div class="flex items-center gap-4 bg-stone-100 dark:bg-stone-900 p-3 rounded-lg">
+                    <img class="rounded-md h-20 w-20 object-cover" data-alt="An olive grove in Salento."
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuCo4TWc1Ij_CHu2ZBkwbMg5iSjefggfR1ETx3bTArFohH3AXWsf2Lzao3cjlnfO7vxIQi1YoNgIJZf4xsnmrSigPzVZwfEYhkHuEMwjCNs3UgsimIo8N3rVqR0ge1t5Ue0F-AR5zHk6nW3OHreLn6VEaXoyZcE3PxIBOJgRfYX85kNd6BOy9R3fe6Zv4LCWsO0p1J9ZgNECdch3kwZuGKhLq_9JeKZdOPiWUPwTNKlgBAGZAoC6L0YPPm_f_XWQBLp9aH-v3FIcdhSe" />
+                    <div class="flex-1">
+                        <p class="font-bold text-stone-800 dark:text-stone-200 font-display">Sagra dell'Olio</p>
+                        <p class="text-sm text-stone-600 dark:text-stone-400 font-sans">August 20th, Otranto</p>
+                    </div>
+                    <button class="text-stone-800 dark:text-stone-200">
+                        <span class="material-symbols-outlined">arrow_forward_ios</span>
+                    </button>
+                </div>
+                <div class="flex items-center gap-4 bg-stone-100 dark:bg-stone-900 p-3 rounded-lg">
+                    <img class="rounded-md h-20 w-20 object-cover" data-alt="A picturesque street in Gallipoli."
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuBMDEEeVXAt2I2ZClO-v6Rtt1yzakNdqwOMgS3RrLn4m7UIdY_M0LAJkv1nxdfULX6yYtcnufFG6jtkcfVRWN_1qEMWNWidh38IvTJt1QcPSLnr-DvM4Kx_vYwXg89AK1UlOQ34erYq_KaIC_tB4E6Dh_GymGQZBDvjJQQ6eLbFuiaF74zRzmD4uqCVmoCGx2ve_bdsybAZthIUfSsxHNUTO3U6tZjmGWG826CR0115MoHOTsvwMfEhHdvHjGPPpnR2n1uNOZHDseeX" />
+                    <div class="flex-1">
+                        <p class="font-bold text-stone-800 dark:text-stone-200 font-display">Festa di Santa Cristina</p>
+                        <p class="text-sm text-stone-600 dark:text-stone-400 font-sans">July 23rd, Gallipoli</p>
+                    </div>
+                    <button class="text-stone-800 dark:text-stone-200">
+                        <span class="material-symbols-outlined">arrow_forward_ios</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <nav
+            class="fixed bottom-0 left-0 right-0 bg-background-light dark:bg-background-dark border-t border-stone-200 dark:border-stone-800 z-10">
+            <div class="flex justify-around h-16">
+                <a class="flex flex-col items-center justify-center text-stone-600 dark:text-stone-400 hover:text-primary dark:hover:text-primary transition-colors"
+                    href="#">
+                    <span class="material-symbols-outlined">home</span>
+                    <span class="text-xs font-medium">Home</span>
+                </a>
+                <a class="flex flex-col items-center justify-center text-stone-600 dark:text-stone-400 hover:text-primary dark:hover:text-primary transition-colors"
+                    href="#">
+                    <span class="material-symbols-outlined">group</span>
+                    <span class="text-xs font-medium">Chi siamo</span>
+                </a>
+                <a class="flex flex-col items-center justify-center text-primary dark:text-primary" href="#">
+                    <span class="material-symbols-outlined">calendar_month</span>
+                    <span class="text-xs font-medium">Eventi</span>
+                </a>
+                <a class="flex flex-col items-center justify-center text-stone-600 dark:text-stone-400 hover:text-primary dark:hover:text-primary transition-colors"
+                    href="#">
+                    <span class="material-symbols-outlined">photo_camera</span>
+                    <span class="text-xs font-medium">Galleria</span>
+                </a>
+                <a class="flex flex-col items-center justify-center text-stone-600 dark:text-stone-400 hover:text-primary dark:hover:text-primary transition-colors"
+                    href="#">
+                    <span class="material-symbols-outlined">more_horiz</span>
+                    <span class="text-xs font-medium">Altro</span>
+                </a>
+            </div>
+        </nav>
+    </div>
+</body>
+
+</html>
